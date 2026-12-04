@@ -1,7 +1,7 @@
 name: Update CoinFlow News
 
 on:
-   schedule:
+  schedule:
     - cron: '25 * * * *'
   workflow_dispatch:
 
@@ -25,7 +25,7 @@ jobs:
 
       - name: Commit and push updated data.json
         run: |
-          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.email "41898282+github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
           git add data.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update CoinFlow news" && git push)
