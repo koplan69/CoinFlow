@@ -1,8 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-04T23:58:50+12:00",
-    "source": "https://forklog.com",
+    "updated_at": "2026-12-05T00:03:30+12:00",
+    "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
-  "items": []
+  "items": [
+    {
+      "category": "Игры",
+      "title": "Пиковый онлайн Warhammer 40,000: Dawn of War 4 в Steam вскоре после релиза достиг почти 70 тысяч игроков",
+      "summary": "Благодаря полноценному релизу стратегия Warhammer 40,000: Dawn of War 4 смогла значительно увеличить показатель пикового онлайна в Steam.",
+      "link": "https://www.igromania.ru/news/170441/pikovyij-onlajn-warhammer-40000-dawn-of-war-4-v-steam-vskore-posle-reliza-dostig-pochti-70-tyisyach-igrokov/",
+      "time": "2026-12-05T00:03:30+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Дополнение для Cronos: The New Dawn создателей ремейка Silent Hill 2 похвалили и поругали",
+      "summary": "Bloober Team выпустила полное издание Cronos: The New Dawn — The Final Countdown Edition — и дополнение Cronos: Lazarus.",
+      "link": "https://www.igromania.ru/news/170440/dopolnenie-dlya-cronos-the-new-dawn-sozdatelej-remejka-silent-hill-2-pohvalili-i-porugali/",
+      "time": "2026-12-05T00:03:30+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Рэпер Дрейк выступит с концертом в Fortnite — это его первое шоу за последние 3 года",
+      "summary": "Несколько недель фанаты Fortnite пытались угадать личность загадочного «Капитана Икс» (Captain X), появление которого Epic Games активно тизерила. И вот, наконец, тайна раскрыта.",
+      "link": "https://www.igromania.ru/news/170439/reper-drejk-vyistupit-s-kontsertom-v-fortnite-eto-ego-pervoe-shou-za-poslednie-3-goda/",
+      "time": "2026-12-05T00:03:30+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Событие Мияке указало на возраст древесины из средневековой башни",
+      "summary": "Испанские и нидерландские ученые выявили в древесине, которая использовалась при строительстве средневековой башни в Каталонии, годичные кольца, образовавшиеся во время одного из событий...",
+      "link": "https://nplus1.ru/news/2026/12/04/fullola-tower",
+      "time": "2026-12-05T00:03:30+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Высокое нормальное давление связали с повышенным риском развития периферического атеросклероза",
+      "summary": "Высокое нормальное давление связали с повышенным риском развития периферического атеросклероза",
+      "link": "https://nplus1.ru/news/2026/12/04/elevated-blood-pressure",
+      "time": "2026-12-05T00:03:30+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Высокие дозы окситоцина во время родов не снизили риск проведения кесарева сечения",
+      "summary": "Высокие дозы окситоцина во время родов не снизили риск проведения кесарева сечения",
+      "link": "https://nplus1.ru/news/2026/12/04/oxytocin-induction-labour",
+      "time": "2026-12-05T00:03:30+12:00"
+    }
+  ]
 }
