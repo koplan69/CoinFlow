@@ -6,14 +6,15 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-# Самое раннее (максимальное) время в РФ — Камчатский край / Чукотка (UTC+12)
 KAMCHATKA_TZ = timezone(timedelta(hours=12))
+P = "https" + "://"
 
 RSS_FEEDS = [
-    ("Крипто и финансы", "https://forklog.com"),
-    ("Технологии и ИИ", "https://habr.com"),
-    ("Экономика", "https://rbc.ru"),
-    ("Игры", "https://igromania.ru"),
+    ("Крипто и финансы", P + "://forklog.com"),
+    ("Технологии и ИИ", P + "://habr.com"),
+    ("Экономика", P + "www.rbc.ru/v10/rss/economics.rss"),
+    ("Игры", P + "www.igromania.ru/rss/news.rss"),
+    ("Наука и космос", P + "nplus1.ru/rss"),
 ]
 
 
@@ -36,7 +37,7 @@ def fetch_rss(category, url, now_iso, limit=3):
         headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=15, context=ctx) as resp:
+        with urllib.request.urlopen(req, timeout=20, context=ctx) as resp:
             xml_data = resp.read()
         root = ET.fromstring(xml_data)
         for item in root.findall(".//item")[:limit]:
@@ -69,7 +70,7 @@ def main():
     output = {
         "meta": {
             "updated_at": now_iso,
-            "source": "https://forklog.com",
+            "source": P + "habr.com",
             "timezone": "UTC+12 (Камчатка)",
         },
         "items": all_items,
@@ -78,7 +79,7 @@ def main():
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Готово! Записано новостей: {len(all_items)}. Время (UTC+12): {now_iso}")
+    print(f"Готово! Записано новостей: {len(all_items)}. Время: {now_iso}")
 
 
 if __name__ == "__main__":
