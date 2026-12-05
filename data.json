@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T14:58:20+12:00",
+    "updated_at": "2026-12-06T00:23:38+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Новый трейлер Heroes of Might and Magic III Remake посвятили фракции «Замок»",
-      "summary": "Ubisoft выпустила новый трейлер Heroes of Might and Magic III Remake — ремейку культовой стратегии, вышедшей в 1999 году. Ролик посвятили одной из 8 фракций — «Замку».",
-      "link": "https://www.igromania.ru/news/170446/novyij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-zamok/",
-      "time": "2026-12-05T14:58:20+12:00"
+      "title": "Созатели анимационного сериала по мотивам «Зайчика» показали тестовую тизер-сцену и скетчи героев",
+      "summary": "На Comic Con Игромир 2026 представили новые материалы аниме-адаптации мрачной визуальной новеллы «Зайчик» (Tiny Bunny).",
+      "link": "https://www.igromania.ru/news/170460/sozateli-animatsionnogo-seriala-po-motivam-zajchika-pokazali-testovuyu-tizer-stsenu-i-sketchi-geroev/",
+      "time": "2026-12-06T00:23:38+12:00"
     },
     {
       "category": "Игры",
-      "title": "​Marvelʼs Wolverine получила обновление с хардкорным режимом «Смерть Росомахи»",
-      "summary": "Разработчики Marvel’s Wolverine выпустили крупное обновление, добавляющее в экшен о Росомахе новый контент.",
-      "link": "https://www.igromania.ru/news/170445/marvels-wolverine-poluchila-obnovlenie-s-hardkornyim-rezhimom-smert-rosomahi/",
-      "time": "2026-12-05T14:58:20+12:00"
+      "title": "Создатели Garryʼs Mod подтверждают, что их песочница s&box станет бесплатной 15 декабря",
+      "summary": "Facepunch Studios официально подтверждает: её песочница s&box станет условно-бесплатной с 15 декабря. Изначально переход на новую модель планировали совершить 10 декабря.",
+      "link": "https://www.igromania.ru/news/170459/sozdateli-garrys-mod-podtverzhdayut-chto-ih-pesochnitsa-s-and-box-stanet-besplatnoj-15-dekabrya/",
+      "time": "2026-12-06T00:23:38+12:00"
     },
     {
       "category": "Игры",
-      "title": "Genshin Impact получит обновление 7.3 «Мир, который она так любит» 16 декабря — вышли новые трейлеры",
-      "summary": "Создатели Genshin Impact выпустили трейлер готовящегося обновления 7.3. И объявили, что «Мир, который она так любит» выйдет уже 16 декабря. «Это обновление станет поворотным моментом в...",
-      "link": "https://www.igromania.ru/news/170444/genshin-impact-poluchit-obnovlenie-73-mir-kotoryij-ona-tak-lyubit-16-dekabrya-vyishli-novyie-trejleryi/",
-      "time": "2026-12-05T14:58:20+12:00"
+      "title": "Atomic Heart: The Cube получила пятый тизер, в котором земля уходит из-под ног",
+      "summary": "Mundfish представила уже пятый из серии «Архивные файлы» тизер многопользовательского шутера Atomic Heart: The Cube. В нём у героя буквально земля уходит из-под ног.",
+      "link": "https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
+      "time": "2026-12-06T00:23:38+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Станция «Тяньвэнь-2» взяла пробу грунта с астероида Камоалева",
+      "summary": "Станция «Тяньвэнь-2» взяла пробу грунта с астероида Камоалева",
+      "link": "https://nplus1.ru/news/2026/12/05/tianwen-2-probe",
+      "time": "2026-12-06T00:23:38+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Про себя",
       "summary": "Внутренняя речь разнообразна: у кого-то она озвучивается чужими голосами, кто-то использует в ней выражения, которые никогда бы не пробрались в обычную речь. У кого-то внутренний голос...",
       "link": "https://nplus1.ru/material/2026/12/04/inner-voice",
-      "time": "2026-12-05T14:58:20+12:00"
+      "time": "2026-12-06T00:23:38+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Около глаз моллюска нашли источник предшественников нейронов",
       "summary": "Около глаз моллюска нашли источник предшественников нейронов",
       "link": "https://nplus1.ru/news/2026/12/04/brain-expansion",
-      "time": "2026-12-05T14:58:20+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "«Древо жизни: Величайшая научная головоломка»",
-      "summary": "Никто не знает, сколько видов живых организмов обитает на Земле, — точно понятно лишь то, что нам до сих пор известна малая их часть. При этом виды, живущие буквально по соседству, могут...",
-      "link": "https://nplus1.ru/blog/2026/12/04/the-tree-of-life",
-      "time": "2026-12-05T14:58:20+12:00"
+      "time": "2026-12-06T00:23:38+12:00"
     }
   ]
 }
