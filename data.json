@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T14:45:18+12:00",
+    "updated_at": "2026-12-08T01:57:22+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Хайп-трейлер The Game Awards 2026 показывает GTA 6, Resident Evil Requiem, The Legend of Zelda и другие отличные игры года",
-      "summary": "Джефф Кили, организатор и ведущий The Game Awards, опубликовал хайп-трейлер готовящейся церемонии, которая состоится 11 декабря в 3:30 МСК. В ролике показывают лучшие игры уходящего года.",
-      "link": "https://www.igromania.ru/news/170475/hajp-trejler-the-game-awards-2026-pokazyivaet-gta-6-resident-evil-requiem-the-legend-of-zelda-i-drugie-otlichnyie-igryi-goda/",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "Comic Con Игромир посетили 45 тысяч гостей",
+      "summary": "Фестиваль Comic Con Игромир с 3 по 6 декабря посетили 45 тысяч гостей, а свои проекты представили более 150 компаний. Организаторы официально объявили, что следующее шоу состоится в 2027...",
+      "link": "https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/",
+      "time": "2026-12-08T01:57:22+12:00"
     },
     {
       "category": "Игры",
-      "title": "Продажи Persona 3 Reload перевалили за отметку в 4 млн копий",
-      "summary": "Тираж Persona 3 Reload превысил отметку в 4 млн копий, сообщили в компании Altus. Разработчики отметили, что она стала отличной возможностью для более широкого продвижения серии.",
-      "link": "https://www.igromania.ru/news/170474/prodazhi-persona-3-reload-perevalili-za-otmetku-v-4-mln-kopij/",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "Авторы сериала по «Гарри Поттеру» заявили, что покажут множество событий из книг",
+      "summary": "Создатели сериала по «Гарри Поттеру» рассказали о работе над новой экранизацией.",
+      "link": "https://www.igromania.ru/news/170487/avtoryi-seriala-po-garri-potteru-zayavili-chto-pokazhut-mnozhestvo-sobyitij-iz-knig/",
+      "time": "2026-12-08T01:57:22+12:00"
     },
     {
       "category": "Игры",
-      "title": "Обладатель «Эмми» Стивен Рут записал для GTA 6 около 15 тысяч дополнительных реплик",
-      "summary": "Обладатель премии «Эмми» Стивен Рут рассказал, что записал около 15 тысяч дополнительных реплик для Брайана Хедера в Grand Theft Auto VI.",
-      "link": "https://www.igromania.ru/news/170473/obladatel-emmi-stiven-rut-zapisal-dlya-gta-6-okolo-15-tyisyach-dopolnitelnyih-replik/",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "GTA 6 охватила почти половину всей аудитории PS5 и Xbox Series, заявили аналитики",
+      "summary": "За прошедшие выходные геймеры купили ещё миллион копий GTA 6, заявили эксперты Alinea Analytics.",
+      "link": "https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
+      "time": "2026-12-08T01:57:22+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Станция «Тяньвэнь-2» взяла пробу грунта с астероида Камоалева",
-      "summary": "Станция «Тяньвэнь-2» взяла пробу грунта с астероида Камоалева",
-      "link": "https://nplus1.ru/news/2026/12/05/tianwen-2-probe",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "Физики обнаружили признаки сверхтекучести в кристаллах из экситонов",
+      "summary": "Физики обнаружили признаки сверхтекучести в кристаллах из экситонов",
+      "link": "https://nplus1.ru/news/2026/12/07/supersolid-crystals-of-dipolar-excitons",
+      "time": "2026-12-08T01:57:22+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Про себя",
-      "summary": "Внутренняя речь разнообразна: у кого-то она озвучивается чужими голосами, кто-то использует в ней выражения, которые никогда бы не пробрались в обычную речь. У кого-то внутренний голос...",
-      "link": "https://nplus1.ru/material/2026/12/04/inner-voice",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "Римский акведук на Крите забросили через семь или восемь лет",
+      "summary": "Европейские исследователи описали небольшой акведук римского времени, остатки которого находятся на северо-западе острова Крит. Он представлял собой сооружение, построенное во II или III...",
+      "link": "https://nplus1.ru/news/2026/12/07/aqueduct-of-roman-minoa",
+      "time": "2026-12-08T01:57:22+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Около глаз моллюска нашли источник предшественников нейронов",
-      "summary": "Около глаз моллюска нашли источник предшественников нейронов",
-      "link": "https://nplus1.ru/news/2026/12/04/brain-expansion",
-      "time": "2026-12-07T14:45:18+12:00"
+      "title": "Хорошее субъективное самочувствие связали со сниженным риском смерти у пожилых",
+      "summary": "Хорошее субъективное самочувствие связали со сниженным риском смерти у пожилых",
+      "link": "https://nplus1.ru/news/2026/12/07/subjective-wellbeing-mortality",
+      "time": "2026-12-08T01:57:22+12:00"
     }
   ]
 }
