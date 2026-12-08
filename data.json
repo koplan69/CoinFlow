@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-08T15:41:36+12:00",
+    "updated_at": "2026-12-09T03:46:36+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Первый тизер новых «Симпсонов в кино» особенно порадовал фанатов Marvel и «Мстителей»",
-      "summary": "Новый полнометражный мультфильм о Симпсонах получил первый тизер и полноценное название — The Simpsons vs The Future («Симпсоны против будущего»). Его премьера запланирована на 3...",
-      "link": "https://www.igromania.ru/news/170500/pervyij-tizer-novyih-simpsonov-v-kino-osobenno-poradoval-fanatov-marvel-i-mstitelej/",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Warhammer 40,000: Rogue Trader получила финальное дополнение Processional of the Damned",
+      "summary": "Команда Owlcat Games выпустила финальное четвёртое дополнение для Warhammer 40,000: Rogue Trader.",
+      "link": "https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
+      "time": "2026-12-09T03:46:36+12:00"
     },
     {
       "category": "Игры",
-      "title": "Ролевой экшен Ananta в духе «аниме-GTA» получил обзорный трейлер на 8 минут",
-      "summary": "NetEase Games представила обзорный трейлер своего амбициозного ролевого экшена Ananta.",
-      "link": "https://www.igromania.ru/news/170499/rolevoj-ekshen-ananta-v-duhe-anime-gta-poluchil-obzornyij-trejler-na-8-minut/",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Warhammer 40,000: Dawn of War 4 расположилась на первой строчке свежего чарта Steam",
+      "summary": "Стратегия Warhammer 40,000: Dawn of War 4 на фоне полноценного релиза поднялась на первую строчку в свежих чартах Steam, где игры упорядочены по выручке за неделю.",
+      "link": "https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
+      "time": "2026-12-09T03:46:36+12:00"
     },
     {
       "category": "Игры",
-      "title": "В экшен Valor Mortis создателей Ghostrunner добавят «Новую игру+» в обновлении 10 декабря",
-      "summary": "Lyrical Games и One More Level готовят для своего экшена Valor Mortis первое крупное обновление.",
-      "link": "https://www.igromania.ru/news/170498/v-ekshen-valor-mortis-sozdatelej-ghostrunner-dobavyat-novuyu-igru-v-obnovlenii-10-dekabrya/",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Helldivers 2 получила обновление под названием «Крылья свободы»",
+      "summary": "Разработчики Helldivers 2 выпустили масштабное обновление под названием «Крылья свободы». Главное из патчноута: в игре появились кибер-собаки, которые будут нападать стаями;",
+      "link": "https://www.igromania.ru/news/170529/helldivers-2-poluchila-obnovlenie-pod-nazvaniem-kryilya-svobodyi/",
+      "time": "2026-12-09T03:46:36+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "NASA показало первые снимки телескопа Нэнси Роман",
-      "summary": "NASA показало первые снимки телескопа Нэнси Роман",
-      "link": "https://nplus1.ru/news/2026/12/08/ngrst-first-photos",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Физики зарегистрировали электронный захват в теллуре-123",
+      "summary": "Физики зарегистрировали электронный захват в теллуре-123",
+      "link": "https://nplus1.ru/news/2026/12/08/cuore-te123",
+      "time": "2026-12-09T03:46:36+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Современные птицы переизобретали «штаны» из перьев 28 раз",
-      "summary": "Современные птицы переизобретали «штаны» из перьев 28 раз",
-      "link": "https://nplus1.ru/news/2026/12/07/hindlimb-feathers-evolution",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
+      "summary": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
+      "link": "https://nplus1.ru/news/2026/12/08/lateral-supine-positioning",
+      "time": "2026-12-09T03:46:36+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Задача тысячелетия, неуловимые глюболы и лекарство от рака",
-      "summary": "Задача тысячелетия, неуловимые глюболы и лекарство от рака",
-      "link": "https://nplus1.ru/material/2026/12/07/nature-2026",
-      "time": "2026-12-08T15:41:36+12:00"
+      "title": "Число людей с больной спиной во всем мире выросло на одну Москву за три года",
+      "summary": "Число людей с больной спиной во всем мире выросло на одну Москву за три года",
+      "link": "https://nplus1.ru/news/2026/12/08/back-pain-burden",
+      "time": "2026-12-09T03:46:36+12:00"
     }
   ]
 }
