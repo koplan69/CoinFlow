@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T13:59:09+12:00",
+    "updated_at": "2026-12-10T03:12:53+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "В Overwatch начался шестой сезон с новым героем, обновлением Blizzard World и режимом «2-2-2»",
-      "summary": "В Overwatch (2023) начался шестой сезон под названием «Погоня за тенями». Главной особенностью обновления стал новый атакующий герой-омник по имени Хадсон.",
-      "link": "https://www.igromania.ru/news/170537/v-overwatch-nachalsya-shestoj-sezon-s-novyim-geroem-obnovleniem-blizzard-world-i-rezhimom-2-2-2/",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "«Соник 4 в кино» получил первый трейлер с путешествиями в прошлое и будущее",
+      "summary": "Фильм «Соник 4 в кино» получил первый трейлер, в котором ёжик Соник и его друзья путешествуют во времени.",
+      "link": "https://www.igromania.ru/news/170572/sonik-4-v-kino-poluchil-trejler-s-puteshestviyami-v-proshloe-i-buduschee/",
+      "time": "2026-12-10T03:12:53+12:00"
     },
     {
       "category": "Игры",
-      "title": "Экшен Stranger Than Heaven создателей Yakuza ушёл на золото, чтобы выйти 15 января",
-      "summary": "Создатели Yakuza/Like a Dragon объявили, что их новый экшен Stranger Than Heaven ушёл на золото.",
-      "link": "https://www.igromania.ru/news/170536/ekshen-stranger-than-heaven-sozdatelej-yakuza-ushyol-na-zoloto-chtobyi-vyijti-15-yanvarya/",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "Новое дополнение The King is Watching добавляет в стратегию трёх новых правителей",
+      "summary": "Стратегия The King is Watching получила дополнение Crowns of Legends (или «Корона легенд»). Оно добавляет в игру трёх новых правителей.",
+      "link": "https://www.igromania.ru/news/170571/novoe-dopolnenie-the-king-is-watching-dobavlyaet-v-strategiyu-tryoh-novyih-pravitelej/",
+      "time": "2026-12-10T03:12:53+12:00"
     },
     {
       "category": "Игры",
-      "title": "Аниме «Призрак Цусимы: Легенды» по Ghost of Tsushima получил трейлер с вторжением монголов",
-      "summary": "Авторы анима «Призрак Цусимы: Легенды», основанного на видеоигра Ghost of Tsushima, получил полутораминутный трейлер.",
-      "link": "https://www.igromania.ru/news/170535/anime-prizrak-tsusimyi-legendyi-po-ghost-of-tsushima-poluchil-trejler-s-vtorzheniem-mongolov/",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "«Дальнобойщики 3» в «золотом издании» домчались до Steam",
+      "summary": "Дальнобойщики 3: покорение Америки, вышедшие в 2009 году, домчались и до Steam — «золотое издание» игры продаётся здесь за 301 рубль (с учётом скидки в 10%).",
+      "link": "https://www.igromania.ru/news/170570/dalnobojschiki-3-v-zolotom-izdanii-domchalis-do-steam/",
+      "time": "2026-12-10T03:12:53+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Альпёге заявил о решении abc-гипотезы",
-      "summary": "Альпёге заявил о решении abc-гипотезы",
-      "link": "https://nplus1.ru/news/2026/12/08/41-files-of-alpoge",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "Выдавливание крови из пуповины не снизило риск поражений головного мозга и смерти у вялых новорожденных",
+      "summary": "Выдавливание крови из пуповины не снизило риск поражений головного мозга и смерти у вялых новорожденных",
+      "link": "https://nplus1.ru/news/2026/12/09/umbilical-cord-milking",
+      "time": "2026-12-10T03:12:53+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Физики зарегистрировали электронный захват в теллуре-123",
-      "summary": "Физики зарегистрировали электронный захват в теллуре-123",
-      "link": "https://nplus1.ru/news/2026/12/08/cuore-te123",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "Физики приблизились к достоверному наблюдению распада бозона Хиггса на два мюона",
+      "summary": "Физики приблизились к достоверному наблюдению распада бозона Хиггса на два мюона",
+      "link": "https://nplus1.ru/news/2026/12/09/atlas-higgs-to-two-muons",
+      "time": "2026-12-10T03:12:53+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
-      "summary": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
-      "link": "https://nplus1.ru/news/2026/12/08/lateral-supine-positioning",
-      "time": "2026-12-09T13:59:09+12:00"
+      "title": "«Почва: Как мы используем главный ресурс человечества»",
+      "summary": "В XXI веке мы зависим от почвы так же сильно, как и наши предки: почти вся пища, потребляемая человечеством, получена благодаря земле. Это крайне ценный и к тому же ограниченный ресурс,...",
+      "link": "https://nplus1.ru/blog/2026/12/09/bookshelf-soil",
+      "time": "2026-12-10T03:12:53+12:00"
     }
   ]
 }
