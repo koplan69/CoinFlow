@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T03:46:36+12:00",
+    "updated_at": "2026-12-09T13:59:09+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Warhammer 40,000: Rogue Trader получила финальное дополнение Processional of the Damned",
-      "summary": "Команда Owlcat Games выпустила финальное четвёртое дополнение для Warhammer 40,000: Rogue Trader.",
-      "link": "https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
-      "time": "2026-12-09T03:46:36+12:00"
+      "title": "В Overwatch начался шестой сезон с новым героем, обновлением Blizzard World и режимом «2-2-2»",
+      "summary": "В Overwatch (2023) начался шестой сезон под названием «Погоня за тенями». Главной особенностью обновления стал новый атакующий герой-омник по имени Хадсон.",
+      "link": "https://www.igromania.ru/news/170537/v-overwatch-nachalsya-shestoj-sezon-s-novyim-geroem-obnovleniem-blizzard-world-i-rezhimom-2-2-2/",
+      "time": "2026-12-09T13:59:09+12:00"
     },
     {
       "category": "Игры",
-      "title": "Warhammer 40,000: Dawn of War 4 расположилась на первой строчке свежего чарта Steam",
-      "summary": "Стратегия Warhammer 40,000: Dawn of War 4 на фоне полноценного релиза поднялась на первую строчку в свежих чартах Steam, где игры упорядочены по выручке за неделю.",
-      "link": "https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
-      "time": "2026-12-09T03:46:36+12:00"
+      "title": "Экшен Stranger Than Heaven создателей Yakuza ушёл на золото, чтобы выйти 15 января",
+      "summary": "Создатели Yakuza/Like a Dragon объявили, что их новый экшен Stranger Than Heaven ушёл на золото.",
+      "link": "https://www.igromania.ru/news/170536/ekshen-stranger-than-heaven-sozdatelej-yakuza-ushyol-na-zoloto-chtobyi-vyijti-15-yanvarya/",
+      "time": "2026-12-09T13:59:09+12:00"
     },
     {
       "category": "Игры",
-      "title": "Helldivers 2 получила обновление под названием «Крылья свободы»",
-      "summary": "Разработчики Helldivers 2 выпустили масштабное обновление под названием «Крылья свободы». Главное из патчноута: в игре появились кибер-собаки, которые будут нападать стаями;",
-      "link": "https://www.igromania.ru/news/170529/helldivers-2-poluchila-obnovlenie-pod-nazvaniem-kryilya-svobodyi/",
-      "time": "2026-12-09T03:46:36+12:00"
+      "title": "Аниме «Призрак Цусимы: Легенды» по Ghost of Tsushima получил трейлер с вторжением монголов",
+      "summary": "Авторы анима «Призрак Цусимы: Легенды», основанного на видеоигра Ghost of Tsushima, получил полутораминутный трейлер.",
+      "link": "https://www.igromania.ru/news/170535/anime-prizrak-tsusimyi-legendyi-po-ghost-of-tsushima-poluchil-trejler-s-vtorzheniem-mongolov/",
+      "time": "2026-12-09T13:59:09+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Альпёге заявил о решении abc-гипотезы",
+      "summary": "Альпёге заявил о решении abc-гипотезы",
+      "link": "https://nplus1.ru/news/2026/12/08/41-files-of-alpoge",
+      "time": "2026-12-09T13:59:09+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Физики зарегистрировали электронный захват в теллуре-123",
       "summary": "Физики зарегистрировали электронный захват в теллуре-123",
       "link": "https://nplus1.ru/news/2026/12/08/cuore-te123",
-      "time": "2026-12-09T03:46:36+12:00"
+      "time": "2026-12-09T13:59:09+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
       "summary": "Положение на боку после анестезии снизило частоту и тяжесть гипоксемии у детей",
       "link": "https://nplus1.ru/news/2026/12/08/lateral-supine-positioning",
-      "time": "2026-12-09T03:46:36+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Число людей с больной спиной во всем мире выросло на одну Москву за три года",
-      "summary": "Число людей с больной спиной во всем мире выросло на одну Москву за три года",
-      "link": "https://nplus1.ru/news/2026/12/08/back-pain-burden",
-      "time": "2026-12-09T03:46:36+12:00"
+      "time": "2026-12-09T13:59:09+12:00"
     }
   ]
 }
