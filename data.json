@@ -1,30 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T00:11:31+12:00",
+    "updated_at": "2026-12-12T18:00:08+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
-      "category": "Наука и космос",
-      "title": "В римских термах обнаружили напольную мозаику с изображениями сбора винограда",
-      "summary": "Испанские археологи во главе с Кармен Аной Пардо (Carmen Ana Pardo) из Университета Альмерии недавно совершили очередное открытие, когда работали среди руин древнего римского города...",
-      "link": "https://nplus1.ru/news/2026/12/11/roman-mosaic-in-murgi",
-      "time": "2026-12-12T00:11:31+12:00"
+      "category": "Игры",
+      "title": "Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»",
+      "summary": "Создатели хоррора Until Dawn 2 провели презентацию, где показали сам игровой процесс и пообщались с актёрами.",
+      "link": "https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
+      "time": "2026-12-12T18:00:08+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Создатели Star Wars: Knights of the Old Republic Remake прокомментировали «ошибку» с Xbox Game Pass",
+      "summary": "Star Wars: Knights of the Old Republic Remake официально — и повторно — представили на The Game Awards 2026.",
+      "link": "https://www.igromania.ru/news/170652/sozdateli-star-wars-knights-of-the-old-republic-remake-prokommentirovali-oshibku-s-xbox-game-pass/",
+      "time": "2026-12-12T18:00:08+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Создатели BioShock Memento Mori сменили название и обратились к фанатам серии, рассказав о ремейке",
+      "summary": "Студия Cloud Chamber сменила название на Lightkeeper, чтобы лучше отражать свой фокус на серии BioShock.",
+      "link": "https://www.igromania.ru/news/170651/sozdateli-bioshock-memento-mori-smenili-nazvanie-i-obratilis-k-fanatam-serii-rasskazav-o-remejke/",
+      "time": "2026-12-12T18:00:08+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Еженедельный пилинг супрамолекулярной салициловой кислотой помог при тяжелом акне",
-      "summary": "Еженедельный пилинг супрамолекулярной салициловой кислотой помог при тяжелом акне",
-      "link": "https://nplus1.ru/news/2026/12/11/supramolecular-acne",
-      "time": "2026-12-12T00:11:31+12:00"
+      "title": "38 участков генома связали с одновременным риском сохраняющейся инфекции вируса Эпштейна — Барр и рассеянного склероза",
+      "summary": "38 участков генома связали с одновременным риском сохраняющейся инфекции вируса Эпштейна — Барр и рассеянного склероза",
+      "link": "https://nplus1.ru/news/2026/12/11/ms-ebv-gwas",
+      "time": "2026-12-12T18:00:08+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Четыре часа смартфона в день связали с головной болью и болью в спине",
-      "summary": "Четыре часа смартфона в день связали с головной болью и болью в спине",
-      "link": "https://nplus1.ru/news/2026/12/11/smartphone-pain",
-      "time": "2026-12-12T00:11:31+12:00"
+      "title": "Обработка кожи кокосовым маслом не снизила риск позднего сепсиса у крайне недоношенных детей",
+      "summary": "Обработка кожи кокосовым маслом не снизила риск позднего сепсиса у крайне недоношенных детей",
+      "link": "https://nplus1.ru/news/2026/12/11/coconut-oil-sepsis",
+      "time": "2026-12-12T18:00:08+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Стволовую рептилию из ранней перми назвали древнейшей обладательницей барабанных перепонок",
+      "summary": "Стволовую рептилию из ранней перми назвали древнейшей обладательницей барабанных перепонок",
+      "link": "https://nplus1.ru/news/2026/12/11/araeoscelidian-tympanic-hearing",
+      "time": "2026-12-12T18:00:08+12:00"
     }
   ]
 }
