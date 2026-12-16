@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T19:05:12+12:00",
+    "updated_at": "2026-12-17T06:11:31+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Энди Сёркис рассказал о работе над Clair Obscur: Expedition 33",
-      "summary": "Режиссёр нового «Властелина колец» (накануне получившего первый тизер) Энди Сёркис рассказал о работе над Clair Obscur: Expedition 33. В хите Sandfall он исполнил роль Ренуара.",
-      "link": "https://www.igromania.ru/news/170738/endi-syorkis-rasskazal-o-rabote-nad-clair-obscur-expedition-33/",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Новый трейлер экшена «Царевна» показывает мрачные и величественные локации трёх миров",
+      "summary": "Создатели экшена Tsarevna. Age of Tales опубликовали новый трейлер, который посвятили разнообразным внутриигровым локациям.",
+      "link": "https://www.igromania.ru/news/170759/novyij-trejler-ekshena-tsarevna-pokazyivaet-mrachnyie-i-velichestvennyie-lokatsii-tryoh-mirov/",
+      "time": "2026-12-17T06:11:31+12:00"
     },
     {
       "category": "Игры",
-      "title": "Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 млн копий — аналитики",
-      "summary": "Аналитики из Alinea Analytics сообщают, что продажи Grand Theft Auto VI составили уже 61,4 млн копий. Напомним, 60 млн они насчитали на прошлой неделе.",
-      "link": "https://www.igromania.ru/news/170737/prodazhi-grand-theft-auto-6-menee-chem-za-mesyats-prevyisili-61-mln-kopij-analitiki/",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Продажи Detroit: Become Human превысили 20 миллионов копий",
+      "summary": "Студия Quantic Dream объявила, что продажи Detroit: Become Human превысили 20 миллионов копий.",
+      "link": "https://www.igromania.ru/news/170758/prodazhi-detroit-become-human-prevyisili-20-millionov-kopij/",
+      "time": "2026-12-17T06:11:31+12:00"
     },
     {
       "category": "Игры",
-      "title": "Создатели World of Warcraft: Forever признали, что перемудрили со сложностью рейдов",
-      "summary": "Разработчики World of Warcraft: Forever признали, что рейды «Вершина Хиджала» и «Бездна Барроу» получились слишком сложными.",
-      "link": "https://www.igromania.ru/news/170736/sozdateli-world-of-warcraft-forever-priznali-chto-peremudrili-so-slozhnostyu-rejdov/",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Шутер Squadron 42 во вселенной Star Citizen выйдет 30 июня 2027 года",
+      "summary": "Шутер Squadron 42 во вселенной Star Citizen выйдет на PC 30 июня 2027 года, эксклюзивно сообщает Entertainment Weekly.",
+      "link": "https://www.igromania.ru/news/170757/shuter-squadron-42-vo-vselennoj-star-citizen-vyijdet-30-iyunya/",
+      "time": "2026-12-17T06:11:31+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Редактирование оснований помогло при серповидноклеточной анемии",
-      "summary": "Редактирование оснований помогло при серповидноклеточной анемии",
-      "link": "https://nplus1.ru/news/2026/12/16/scd-base-editing",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Молекулярный кубик Рубика помог полупроводниковому полимеру растянуться",
+      "summary": "Молекулярный кубик Рубика помог полупроводниковому полимеру растянуться",
+      "link": "https://nplus1.ru/news/2026/12/16/molecular-rubik-cube",
+      "time": "2026-12-17T06:11:31+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "OpenAI заявила о доказательстве гипотезы Била",
-      "summary": "OpenAI заявила о доказательстве гипотезы Била",
-      "link": "https://nplus1.ru/news/2026/12/15/openai-beal",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Операции превзошли агонисты ГПП-1 в долгосрочном снижении массы при тяжелом ожирении",
+      "summary": "Операции превзошли агонисты ГПП-1 в долгосрочном снижении массы при тяжелом ожирении",
+      "link": "https://nplus1.ru/news/2026/12/16/mba-vs-agpp-1",
+      "time": "2026-12-17T06:11:31+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Риск слюннокаменной болезни повысился при приеме психотропных препаратов",
-      "summary": "Риск слюннокаменной болезни повысился при приеме психотропных препаратов",
-      "link": "https://nplus1.ru/news/2026/12/15/psychosialolithiasis",
-      "time": "2026-12-16T19:05:12+12:00"
+      "title": "Белок CTCF помог когезину склеить хроматиды между собой",
+      "summary": "Белок CTCF помог когезину склеить хроматиды между собой",
+      "link": "https://nplus1.ru/news/2026/12/16/chromatid-cohesion",
+      "time": "2026-12-17T06:11:31+12:00"
     }
   ]
 }
