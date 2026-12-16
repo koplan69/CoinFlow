@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T02:16:28+12:00",
+    "updated_at": "2026-12-16T19:05:12+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Создатели Call of Duty: Modern Warfare 4 смотрят на отзывы и готовятся к Хэллоуину",
-      "summary": "Соруководитель студии Infinity Ward Джек ОʼХара рассказал о тонкостях создания Call of Duty: Modern Warfare 4. Главное из его слов: авторы серии отказались от выпуска DLC, чтобы не...",
-      "link": "https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "Энди Сёркис рассказал о работе над Clair Obscur: Expedition 33",
+      "summary": "Режиссёр нового «Властелина колец» (накануне получившего первый тизер) Энди Сёркис рассказал о работе над Clair Obscur: Expedition 33. В хите Sandfall он исполнил роль Ренуара.",
+      "link": "https://www.igromania.ru/news/170738/endi-syorkis-rasskazal-o-rabote-nad-clair-obscur-expedition-33/",
+      "time": "2026-12-16T19:05:12+12:00"
     },
     {
       "category": "Игры",
-      "title": "Разработчики Armored Core Prisonerʼs Vigil рассказали об акценте на сюжет и продолжительности игры",
-      "summary": "Геймдиректор Armored Core: Prisoner's Vigil Масару Ямамура и продюсер Ясунори Огура рассказали подробности об игре. Главное: по продолжительности новинка будет похожа на шестую часть;",
-      "link": "https://www.igromania.ru/news/170720/razrabotchiki-armored-core-prisoners-vigil-rasskazali-ob-aktsente-na-syuzhet-i-prodolzhitelnosti-igryi/",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 млн копий — аналитики",
+      "summary": "Аналитики из Alinea Analytics сообщают, что продажи Grand Theft Auto VI составили уже 61,4 млн копий. Напомним, 60 млн они насчитали на прошлой неделе.",
+      "link": "https://www.igromania.ru/news/170737/prodazhi-grand-theft-auto-6-menee-chem-za-mesyats-prevyisili-61-mln-kopij-analitiki/",
+      "time": "2026-12-16T19:05:12+12:00"
     },
     {
       "category": "Игры",
-      "title": "В ARC Raiders тестируют кроссплей только на консолях",
-      "summary": "Разработчики ARC Raiders в небольшом обновлении добавили важное изменение — кроссплей только для консолей, без геймеров на PC. Пока эта функция доступна в качестве тестовой на...",
-      "link": "https://www.igromania.ru/news/170719/v-arc-raiders-testiruyut-krossplej-tolko-na-konsolyah/",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "Создатели World of Warcraft: Forever признали, что перемудрили со сложностью рейдов",
+      "summary": "Разработчики World of Warcraft: Forever признали, что рейды «Вершина Хиджала» и «Бездна Барроу» получились слишком сложными.",
+      "link": "https://www.igromania.ru/news/170736/sozdateli-world-of-warcraft-forever-priznali-chto-peremudrili-so-slozhnostyu-rejdov/",
+      "time": "2026-12-16T19:05:12+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Разрешение родителей попробовать алкоголь связали с позитивным отношением к нему среди детей",
-      "summary": "Разрешение родителей попробовать алкоголь связали с позитивным отношением к нему среди детей",
-      "link": "https://nplus1.ru/news/2026/12/15/children-alcohol-drinking",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "Редактирование оснований помогло при серповидноклеточной анемии",
+      "summary": "Редактирование оснований помогло при серповидноклеточной анемии",
+      "link": "https://nplus1.ru/news/2026/12/16/scd-base-editing",
+      "time": "2026-12-16T19:05:12+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Трогание травы связали со снижением диастолического артериального давления",
-      "summary": "Трогание травы связали со снижением диастолического артериального давления",
-      "link": "https://nplus1.ru/news/2026/12/15/grass-contact",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "OpenAI заявила о доказательстве гипотезы Била",
+      "summary": "OpenAI заявила о доказательстве гипотезы Била",
+      "link": "https://nplus1.ru/news/2026/12/15/openai-beal",
+      "time": "2026-12-16T19:05:12+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Риск сердечной недостаточности повысился с ростом потребления ультраобработанной пищи",
-      "summary": "Риск сердечной недостаточности повысился с ростом потребления ультраобработанной пищи",
-      "link": "https://nplus1.ru/news/2026/12/15/ultra-processed-hf",
-      "time": "2026-12-16T02:16:28+12:00"
+      "title": "Риск слюннокаменной болезни повысился при приеме психотропных препаратов",
+      "summary": "Риск слюннокаменной болезни повысился при приеме психотропных препаратов",
+      "link": "https://nplus1.ru/news/2026/12/15/psychosialolithiasis",
+      "time": "2026-12-16T19:05:12+12:00"
     }
   ]
 }
