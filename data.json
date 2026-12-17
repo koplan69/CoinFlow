@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T06:11:31+12:00",
+    "updated_at": "2026-12-17T12:26:51+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "Свежий ролик Warhammer 40,000: Dark Heresy посвятили агенту Инквизиции — ветерану, потерявшему своё влияние",
+      "summary": "Студия Owlcat опубликовала новый трейлер Warhammer 40,000: Dark Heresy — готовящейся ролевой игры в мрачной вселенной Warhammer 40,000.",
+      "link": "https://www.igromania.ru/news/170760/svezhij-rolik-warhammer-40000-dark-heresy-posvyatili-agentu-inkvizitsii-veteranu-poteryavshemu-svoyo-vliyanie/",
+      "time": "2026-12-17T12:26:51+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "Новый трейлер экшена «Царевна» показывает мрачные и величественные локации трёх миров",
       "summary": "Создатели экшена Tsarevna. Age of Tales опубликовали новый трейлер, который посвятили разнообразным внутриигровым локациям.",
       "link": "https://www.igromania.ru/news/170759/novyij-trejler-ekshena-tsarevna-pokazyivaet-mrachnyie-i-velichestvennyie-lokatsii-tryoh-mirov/",
-      "time": "2026-12-17T06:11:31+12:00"
+      "time": "2026-12-17T12:26:51+12:00"
     },
     {
       "category": "Игры",
       "title": "Продажи Detroit: Become Human превысили 20 миллионов копий",
       "summary": "Студия Quantic Dream объявила, что продажи Detroit: Become Human превысили 20 миллионов копий.",
       "link": "https://www.igromania.ru/news/170758/prodazhi-detroit-become-human-prevyisili-20-millionov-kopij/",
-      "time": "2026-12-17T06:11:31+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Шутер Squadron 42 во вселенной Star Citizen выйдет 30 июня 2027 года",
-      "summary": "Шутер Squadron 42 во вселенной Star Citizen выйдет на PC 30 июня 2027 года, эксклюзивно сообщает Entertainment Weekly.",
-      "link": "https://www.igromania.ru/news/170757/shuter-squadron-42-vo-vselennoj-star-citizen-vyijdet-30-iyunya/",
-      "time": "2026-12-17T06:11:31+12:00"
+      "time": "2026-12-17T12:26:51+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Молекулярный кубик Рубика помог полупроводниковому полимеру растянуться",
-      "summary": "Молекулярный кубик Рубика помог полупроводниковому полимеру растянуться",
-      "link": "https://nplus1.ru/news/2026/12/16/molecular-rubik-cube",
-      "time": "2026-12-17T06:11:31+12:00"
+      "title": "Осельтамивир связали с повышенной смертностью у пациентов с тяжелой формой гриппа",
+      "summary": "Осельтамивир связали с повышенной смертностью у пациентов с тяжелой формой гриппа",
+      "link": "https://nplus1.ru/news/2026/12/17/oseltamivir-critically-influenza",
+      "time": "2026-12-17T12:26:51+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Операции превзошли агонисты ГПП-1 в долгосрочном снижении массы при тяжелом ожирении",
-      "summary": "Операции превзошли агонисты ГПП-1 в долгосрочном снижении массы при тяжелом ожирении",
-      "link": "https://nplus1.ru/news/2026/12/16/mba-vs-agpp-1",
-      "time": "2026-12-17T06:11:31+12:00"
+      "title": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
+      "summary": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
+      "link": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
+      "time": "2026-12-17T12:26:51+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Белок CTCF помог когезину склеить хроматиды между собой",
-      "summary": "Белок CTCF помог когезину склеить хроматиды между собой",
-      "link": "https://nplus1.ru/news/2026/12/16/chromatid-cohesion",
-      "time": "2026-12-17T06:11:31+12:00"
+      "title": "Порезы на неандертальских костях попытались связать не с каннибализмом",
+      "summary": "Исследователи усомнились в том, что многочисленные порезы на неандертальских костях из французской пещеры Ле-Прадель представляют собой свидетельства каннибализма. Ученые сравнили следы,...",
+      "link": "https://nplus1.ru/news/2026/12/16/neanderthal-bones-with-cutmarks",
+      "time": "2026-12-17T12:26:51+12:00"
     }
   ]
 }
