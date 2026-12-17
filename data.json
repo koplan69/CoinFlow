@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T12:26:51+12:00",
+    "updated_at": "2026-12-17T19:31:03+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Свежий ролик Warhammer 40,000: Dark Heresy посвятили агенту Инквизиции — ветерану, потерявшему своё влияние",
-      "summary": "Студия Owlcat опубликовала новый трейлер Warhammer 40,000: Dark Heresy — готовящейся ролевой игры в мрачной вселенной Warhammer 40,000.",
-      "link": "https://www.igromania.ru/news/170760/svezhij-rolik-warhammer-40000-dark-heresy-posvyatili-agentu-inkvizitsii-veteranu-poteryavshemu-svoyo-vliyanie/",
-      "time": "2026-12-17T12:26:51+12:00"
+      "title": "Новая игра создателей Crimson Desert под названием DokeV раскрывается в свежем геймплейном ролике",
+      "summary": "Pearl Abyss, известная по Crimson Desert, представила свежий геймплейный ролик своей новой игры DokeV. Её релиз запланирован на вторую половину 2028 года на PC, PS5 и Xbox Series.",
+      "link": "https://www.igromania.ru/news/170773/novaya-igra-sozdatelej-crimson-desert-pod-nazvaniem-dokev-raskryivaetsya-v-svezhem-gejmplejnom-rolike/",
+      "time": "2026-12-17T19:31:03+12:00"
     },
     {
       "category": "Игры",
-      "title": "Новый трейлер экшена «Царевна» показывает мрачные и величественные локации трёх миров",
-      "summary": "Создатели экшена Tsarevna. Age of Tales опубликовали новый трейлер, который посвятили разнообразным внутриигровым локациям.",
-      "link": "https://www.igromania.ru/news/170759/novyij-trejler-ekshena-tsarevna-pokazyivaet-mrachnyie-i-velichestvennyie-lokatsii-tryoh-mirov/",
-      "time": "2026-12-17T12:26:51+12:00"
+      "title": "Геймдиректор «Ведьмака 4» рассказал о возвращении Иорвета",
+      "summary": "Скояʼтаэль Иорвет после «Ведьмака 2» не появлялся в третьей части. Геймдиректор игры «Ведьмак 4» Себастьян Калемба рассказал, почему его вернули в продолжении.",
+      "link": "https://www.igromania.ru/news/170772/gejmdirektor-vedmaka-4-rasskazal-o-vozvraschenii-iorveta/",
+      "time": "2026-12-17T19:31:03+12:00"
     },
     {
       "category": "Игры",
-      "title": "Продажи Detroit: Become Human превысили 20 миллионов копий",
-      "summary": "Студия Quantic Dream объявила, что продажи Detroit: Become Human превысили 20 миллионов копий.",
-      "link": "https://www.igromania.ru/news/170758/prodazhi-detroit-become-human-prevyisili-20-millionov-kopij/",
-      "time": "2026-12-17T12:26:51+12:00"
+      "title": "Создатели «Ведьмака 4» рассказали, как новое Сопряжение Сфер изменит чудовищ",
+      "summary": "Разработчики игры «Ведьмак 4» рассказали, что приближение нового Сопряжения Сфер сильно повлияет на монстров. «Исследуя земли Цинтры и Ковира, вы столкнётесь со множеством опасностей.",
+      "link": "https://www.igromania.ru/news/170771/sozdateli-vedmaka-4-rasskazali-kak-novoe-sopryazhenie-sfer-izmenit-chudovisch/",
+      "time": "2026-12-17T19:31:03+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Бутан искоренил малярию",
+      "summary": "Бутан искоренил малярию",
+      "link": "https://nplus1.ru/news/2026/12/17/no-more-malaria-in-bhutan",
+      "time": "2026-12-17T19:31:03+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Текст древней поэмы о боге чумы восстановили примерно на 90 процентов",
+      "summary": "Исследователи обнаружили и опубликовали около 120 ранее неизвестных строк так называемой поэмы об Эрре — одного из крупнейших литературных памятников Месопотамии, записанных в древности...",
+      "link": "https://nplus1.ru/news/2026/12/17/erra-epic",
+      "time": "2026-12-17T19:31:03+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Осельтамивир связали с повышенной смертностью у пациентов с тяжелой формой гриппа",
       "summary": "Осельтамивир связали с повышенной смертностью у пациентов с тяжелой формой гриппа",
       "link": "https://nplus1.ru/news/2026/12/17/oseltamivir-critically-influenza",
-      "time": "2026-12-17T12:26:51+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
-      "summary": "Антитела к эболавирусу Заир сохранились через пять лет после вакцинации",
-      "link": "https://nplus1.ru/news/2026/12/17/ebola-vaccine-works-long",
-      "time": "2026-12-17T12:26:51+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Порезы на неандертальских костях попытались связать не с каннибализмом",
-      "summary": "Исследователи усомнились в том, что многочисленные порезы на неандертальских костях из французской пещеры Ле-Прадель представляют собой свидетельства каннибализма. Ученые сравнили следы,...",
-      "link": "https://nplus1.ru/news/2026/12/16/neanderthal-bones-with-cutmarks",
-      "time": "2026-12-17T12:26:51+12:00"
+      "time": "2026-12-17T19:31:03+12:00"
     }
   ]
 }
