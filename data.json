@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T01:09:14+12:00",
+    "updated_at": "2026-12-19T06:15:24+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "​PlayStation представила трейлер релизов на PS5 в 2027 году — без Fable и некоторых других игр",
-      "summary": "На канале PlayStation опубликовали трейлер с играми, которые выйдут на PS5 в 2027 году. В комментариях фанаты платформы с грустью отмечают, что грядёт последний год новых физических релизов.",
-      "link": "https://www.igromania.ru/news/170811/playstation-predstavila-trejler-relizov-na-ps5-v-2027-godu-bez-fable-i-nekotoryih-drugih-igr/",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
+      "summary": "Ubisoft выпустила новый «фракционный» трейлер Heroes of Might and Magic III Remake — ремейка культовой стратегии с дополнениями в комплекте.",
+      "link": "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
+      "time": "2026-12-19T06:15:24+12:00"
     },
     {
       "category": "Игры",
-      "title": "Pathfinder: Wrath of the Righteous и ещё около 20 игр сохранили в программе GOG",
-      "summary": "В программу сохранения игр GOG (GOG Preservation Program) добавили ещё более 20 игр.",
-      "link": "https://www.igromania.ru/news/170810/pathfinder-wrath-of-the-righteous-i-eschyo-okolo-20-igr-sohranili-v-programme-gog/",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Фильму по The Legend of Zelda посвятят Nintendo Direct на следующей неделе",
+      "summary": "Компания Nintendo анонсировала новую трансляцию Nintendo Direct — на этот раз посвящённую готовящейся экранизации The Legend of Zelda. «Директ» состоится 22 декабря в 17:00 МСК.",
+      "link": "https://www.igromania.ru/news/170816/filmu-po-the-legend-of-zelda-posvyatyat-nintendo-direct-na-sleduyuschej-nedele/",
+      "time": "2026-12-19T06:15:24+12:00"
     },
     {
       "category": "Игры",
-      "title": "«Дела у PS5 идут очень хорошо» — президент Sony намекнул, что PlayStation 6 выйдет ещё не скоро",
-      "summary": "Президент Sony Group Corporation Хироки Тотоки во время свежего интервью обсудил настоящее и будущее PlayStation.",
-      "link": "https://www.igromania.ru/news/170809/dela-u-ps5-idut-ochen-horosho-prezident-sony-nameknul-chto-playstation-6-vyijdet-eschyo-ne-skoro/",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Симулятор управления рестораном PlateUp! стал новой бесплатной игрой в Epic Games Store",
+      "summary": "В Epic Games Store началась очередная раздача бесплатной игры. На этот раз в течение суток позволяют забрать симулятор PlateUp!.",
+      "link": "https://www.igromania.ru/news/170815/simulyator-upravleniya-restoranom-plateup-stal-novoj-besplatnoj-igroj-v-epic-games-store/",
+      "time": "2026-12-19T06:15:24+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Витаминно-минеральные комплексы улучшили неонатальные исходы в развивающихся странах",
-      "summary": "Витаминно-минеральные комплексы улучшили неонатальные исходы в развивающихся странах",
-      "link": "https://nplus1.ru/news/2026/12/18/micronutrient-supplementation-pregnancy",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Численность песчаных червей Арракиса оценили в 250 тысяч — миллион взрослых особей",
+      "summary": "Численность песчаных червей Арракиса оценили в 250 тысяч — миллион взрослых особей",
+      "link": "https://nplus1.ru/news/2026/12/18/sand-worms-population",
+      "time": "2026-12-19T06:15:24+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Любимый яд монарха",
-      "summary": "Любимый яд монарха",
-      "link": "https://nplus1.ru/blog/2026/12/18/perst-132",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Собаки раньше кошек повернулись к хозяину в парадигме невыполнимой задачи",
+      "summary": "Собаки раньше кошек повернулись к хозяину в парадигме невыполнимой задачи",
+      "link": "https://nplus1.ru/news/2026/12/18/dogs-cats-and-the-impossible-task",
+      "time": "2026-12-19T06:15:24+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Сауна улучшила липидный профиль",
-      "summary": "Сауна улучшила липидный профиль",
-      "link": "https://nplus1.ru/news/2026/12/18/sauna-and-fat",
-      "time": "2026-12-19T01:09:14+12:00"
+      "title": "Кругом обман",
+      "summary": "Каждый год коллекции древностей и предметов старины пополняются множеством подлинных ценностей: от редких костей архаических людей до ранее неизвестных письменных документов,...",
+      "link": "https://nplus1.ru/material/2026/12/18/archeofakes",
+      "time": "2026-12-19T06:15:24+12:00"
     }
   ]
 }
