@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T11:44:53+12:00",
+    "updated_at": "2026-12-21T17:59:41+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "Тираж Drunken Goddess Reflux добрался до трёх миллионов копий",
+      "summary": "Разработчики Pukey Goddess Shot Trick (она же Drunken Goddess Reflux) сообщили, что тираж игры составляет три миллиона копий.",
+      "link": "https://www.igromania.ru/news/170842/tirazh-drunken-goddess-reflux-dobralsya-do-tryoh-millionov-kopij/",
+      "time": "2026-12-21T17:59:41+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "Graveyard Keeper отдают бесплатно в Epic Games Store",
       "summary": "В магазине Epic Games Store началась бесплатная раздача Graveyard Keeper — симулятор управляющего средневековым кладбищем. Забрать игру можно в течение суток, до 21 декабря, 19:00 МСК.",
       "link": "https://www.igromania.ru/news/170841/graveyard-keeper-otdayut-besplatno-v-epic-games-store/",
-      "time": "2026-12-21T11:44:53+12:00"
+      "time": "2026-12-21T17:59:41+12:00"
     },
     {
       "category": "Игры",
       "title": "Второй сезон «Человека‑бензопилы» выйдет летом 2027 года — смотрим трейлер",
       "summary": "Создатели «Человека‑бензопилы» показали новый трейлер второго сезона и обозначили окно релиза — лето 2027 года. Действие развернётся после событий фильма «Человек‑бензопила: История Резе».",
       "link": "https://www.igromania.ru/news/170840/vtoroj-sezon-chelovekabenzopilyi-vyijdet-letom-2027-goda-smotrim-trejler/",
-      "time": "2026-12-21T11:44:53+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи",
-      "summary": "Один из создателей Halo Маркус Лето заявил, что студия Methodical Games, которой доверили продолжение серии, не заинтересована в помощи ветеранов франшизы.",
-      "link": "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
-      "time": "2026-12-21T11:44:53+12:00"
+      "time": "2026-12-21T17:59:41+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Интенсивная ходьба привела к росту числа малых внеклеточных везикул в грудном молоке",
       "summary": "Интенсивная ходьба привела к росту числа малых внеклеточных везикул в грудном молоке",
       "link": "https://nplus1.ru/news/2026/12/18/breast-milk-vesicles",
-      "time": "2026-12-21T11:44:53+12:00"
+      "time": "2026-12-21T17:59:41+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Кожные клещи помогли мышам ответить на иммунотерапию",
       "summary": "Кожные клещи помогли мышам ответить на иммунотерапию",
       "link": "https://nplus1.ru/news/2026/12/18/mites-vs-cancer",
-      "time": "2026-12-21T11:44:53+12:00"
+      "time": "2026-12-21T17:59:41+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Численность песчаных червей Арракиса оценили в 250 тысяч — миллион взрослых особей",
       "summary": "Численность песчаных червей Арракиса оценили в 250 тысяч — миллион взрослых особей",
       "link": "https://nplus1.ru/news/2026/12/18/sand-worms-population",
-      "time": "2026-12-21T11:44:53+12:00"
+      "time": "2026-12-21T17:59:41+12:00"
     }
   ]
 }
