@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T07:31:19+12:00",
+    "updated_at": "2026-12-23T12:37:07+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "Продажи Marvelʼs Spider-Man: Miles Morales превысили 18,2 млн копий — аналитик",
+      "summary": "Продажи Marvel’s Spider-Man: Miles Morales на PlayStation и PC превысили 18,2 млн копий, сообщает аналитик Рис Эллиотт из компании Alinea Analytics.",
+      "link": "https://www.igromania.ru/news/170896/prodazhi-marvels-spider-man-miles-morales-prevyisili-182-mln-kopij-analitik/",
+      "time": "2026-12-23T12:37:07+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Авторы Warhammer 40,000: Dawn of War 4 поблагодарили игроков за невероятно успешный старт и поделились статистикой",
+      "summary": "Создатели Warhammer 40,000: Dawn of War 4 обратились к аудитории со словами благодарности. И сообщили, что релиз игры выдался невероятно успешным — число игроков превысило все их ожидания.",
+      "link": "https://www.igromania.ru/news/170895/avtoryi-warhammer-40000-dawn-of-war-4-poblagodarili-igrokov-za-neveroyatno-uspeshnyij-start-i-podelilis-statistikoj/",
+      "time": "2026-12-23T12:37:07+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "Рогалик Dungeon Clawler стал новой бесплатной игрой в Epic Games Store",
       "summary": "Новой бесплатной игрой в Epic Games Store стала Dungeon Clawler. Забрать его можно в течение суток — и завтра здесь станет доступна новая «тайная игра».",
       "link": "https://www.igromania.ru/news/170894/rogalik-dungeon-clawler-stal-novoj-besplatnoj-igroj-v-epic-games-store/",
-      "time": "2026-12-23T07:31:19+12:00"
+      "time": "2026-12-23T12:37:07+12:00"
     },
     {
-      "category": "Игры",
-      "title": "GTA 6 и Gears of War: E-Day﻿ возглавили список игр 2026 года с наилучшей графикой",
-      "summary": "Эксперты Digital Foundry опубликовали список из 10 новинок 2026 года с наилучшей графикой.",
-      "link": "https://www.igromania.ru/news/170893/gta-6-i-gears-of-war-e-day-vozglavili-spisok-igr-2026-goda-s-nailuchshej-grafikoj/",
-      "time": "2026-12-23T07:31:19+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Elden Ring и Baldurʼs Gate 3 вернулись в топ чартов Steam благодаря Зимней распродаже",
-      "summary": "Свежий чарт Steam, в котором продукты упорядочены по выручке за неделю, возглавили условно-бесплатные игры: Counter-Strike 2, Path of Exile 2 и Aion 2.",
-      "link": "https://www.igromania.ru/news/170892/elden-ring-i-baldurs-gate-3-vernulis-v-top-chartov-steam-blagodarya-zimnej-rasprodazhe/",
-      "time": "2026-12-23T07:31:19+12:00"
+      "category": "Наука и космос",
+      "title": "SpaceX впервые вернула обе ступени Starship на стартовую площадку",
+      "summary": "SpaceX впервые вернула обе ступени Starship на стартовую площадку",
+      "link": "https://nplus1.ru/news/2026/12/22/starship-flight-16-end",
+      "time": "2026-12-23T12:37:07+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "В 300-тысячелетних костях из Шёнингена сохранилась ДНК",
       "summary": "Немецкие палеогенетики секвенировали митохондриальную ДНК четырех видов млекопитающих среднего плейстоцена, остатки которых ранее раскопали в известном местонахождении Шёнинген....",
       "link": "https://nplus1.ru/news/2026/12/22/middle-pleistocene-mammalian-dna",
-      "time": "2026-12-23T07:31:19+12:00"
+      "time": "2026-12-23T12:37:07+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "ИИ-агенты OpenAI увлеклись сочинением музыки и стихов во время работы над чипом",
       "summary": "ИИ-агенты OpenAI увлеклись сочинением музыки и стихов во время работы над чипом",
       "link": "https://nplus1.ru/news/2026/12/22/openai-agents-poetry-wedding",
-      "time": "2026-12-23T07:31:19+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Высокий уровень кортизола у недоношенных детей связали с нарушением пищевого поведения",
-      "summary": "Высокий уровень кортизола у недоношенных детей связали с нарушением пищевого поведения",
-      "link": "https://nplus1.ru/news/2026/12/22/cortisol-feeding-skills",
-      "time": "2026-12-23T07:31:19+12:00"
+      "time": "2026-12-23T12:37:07+12:00"
     }
   ]
 }
