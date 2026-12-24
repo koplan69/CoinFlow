@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T22:46:37+12:00",
+    "updated_at": "2026-12-25T05:51:56+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Atomfall может попасть в бесплатную раздачу EGS",
-      "summary": "Шутер Atomfall может стать бесплатным на PC. Слух о том, что игра попадёт в бесплатную раздачу EGS, появился в сети.",
-      "link": "https://www.igromania.ru/news/170951/atomfall-mozhet-popast-v-besplatnuyu-razdachu-egs/",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
+      "summary": "В последние годы сервис Steam неоднократно попадал в скандалы, связанные с заражением вирусами через малоизвестные игры и не только. Свежий случай касается Brotato.",
+      "link": "https://www.igromania.ru/news/170963/v-masterskoj-steam-poyavilsya-rassadnik-virusov-publikatsiyu-modov-dlya-brotato-ogranichili/",
+      "time": "2026-12-25T05:51:56+12:00"
     },
     {
       "category": "Игры",
-      "title": "Зимний сезон в Petit Planet — новые соседи, рождественские подарки и праздничный декор",
-      "summary": "Разработчики подготовили тематические ивенты к зимним праздникам для игроков Petit Planet.",
-      "link": "https://www.igromania.ru/news/170938/zimnij-sezon-v-petit-planet-novyie-sosedi-rozhdestvenskie-podarki-i-prazdnichnyij-dekor/",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "Расхваленную ролевую игру Sea of Stars стали бесплатно отдавать в Epic Games Store",
+      "summary": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — ролевая игра Sea of Stars.",
+      "link": "https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
+      "time": "2026-12-25T05:51:56+12:00"
     },
     {
       "category": "Игры",
-      "title": "Создатели Euro Truck Simulator 2 не обещают консольный релиз в 2027 году, но очень постараются",
-      "summary": "Разработчики Euro Truck Simulator 2 и American Truck Simulator обратились к фанатам перед праздниками и рассказали о работе над консольными портами.",
-      "link": "https://www.igromania.ru/news/170950/sozdateli-euro-truck-simulator-2-ne-obeschayut-konsolnyij-reliz-v-2027-godu-no-ochen-postarayutsya/",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "Студия «АКСПЛЕЙ» выпустила приквел визуальной новеллы «Казаки-разбойники»",
+      "summary": "Московская студия «АКСПЛЕЙ» выпустила приквел «Казаки-разбойники. Начало».",
+      "link": "https://www.igromania.ru/news/170961/studiya-aksplej-vyipustila-prikvel-vizualnoj-novellyi-kazaki-razbojniki/",
+      "time": "2026-12-25T05:51:56+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Бактерии помогли превратить полиэтиленовые отходы в протеиновый батончик",
-      "summary": "Бактерии помогли превратить полиэтиленовые отходы в протеиновый батончик",
-      "link": "https://nplus1.ru/news/2026/12/24/pe-protein",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "Figure заставила 400 андроидов круглосуточно мыть посуду",
+      "summary": "Figure заставила 400 андроидов круглосуточно мыть посуду",
+      "link": "https://nplus1.ru/news/2026/12/24/figure-ai-the-loop",
+      "time": "2026-12-25T05:51:56+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "У пациента с пересаженным участком спинного мозга частично восстановилась чувствительность",
-      "summary": "У пациента с пересаженным участком спинного мозга частично восстановилась чувствительность",
-      "link": "https://nplus1.ru/news/2026/12/24/spinal-transplant-ongoing",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "Языковые модели договорились до семантического коллапса",
+      "summary": "Языковые модели договорились до семантического коллапса",
+      "link": "https://nplus1.ru/news/2026/12/24/llm-semantic-collapse",
+      "time": "2026-12-25T05:51:56+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Блокировка ресайклинга заставила рак поджелудочной перейти к импорту пиримидинов",
-      "summary": "Блокировка ресайклинга заставила рак поджелудочной перейти к импорту пиримидинов",
-      "link": "https://nplus1.ru/news/2026/12/24/autophagy-combo",
-      "time": "2026-12-24T22:46:37+12:00"
+      "title": "Хитросплетения борщевика",
+      "summary": "Хитросплетения борщевика",
+      "link": "https://nplus1.ru/blog/2026/12/24/perst-133",
+      "time": "2026-12-25T05:51:56+12:00"
     }
   ]
 }
