@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T05:51:56+12:00",
+    "updated_at": "2026-12-25T11:09:31+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
@@ -10,42 +10,42 @@
       "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
       "summary": "В последние годы сервис Steam неоднократно попадал в скандалы, связанные с заражением вирусами через малоизвестные игры и не только. Свежий случай касается Brotato.",
       "link": "https://www.igromania.ru/news/170963/v-masterskoj-steam-poyavilsya-rassadnik-virusov-publikatsiyu-modov-dlya-brotato-ogranichili/",
-      "time": "2026-12-25T05:51:56+12:00"
+      "time": "2026-12-25T11:09:31+12:00"
     },
     {
       "category": "Игры",
       "title": "Расхваленную ролевую игру Sea of Stars стали бесплатно отдавать в Epic Games Store",
       "summary": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — ролевая игра Sea of Stars.",
       "link": "https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
-      "time": "2026-12-25T05:51:56+12:00"
+      "time": "2026-12-25T11:09:31+12:00"
     },
     {
       "category": "Игры",
       "title": "Студия «АКСПЛЕЙ» выпустила приквел визуальной новеллы «Казаки-разбойники»",
       "summary": "Московская студия «АКСПЛЕЙ» выпустила приквел «Казаки-разбойники. Начало».",
       "link": "https://www.igromania.ru/news/170961/studiya-aksplej-vyipustila-prikvel-vizualnoj-novellyi-kazaki-razbojniki/",
-      "time": "2026-12-25T05:51:56+12:00"
+      "time": "2026-12-25T11:09:31+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
+      "summary": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
+      "link": "https://nplus1.ru/news/2026/12/24/protein-mineralization",
+      "time": "2026-12-25T11:09:31+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Figure заставила 400 андроидов круглосуточно мыть посуду",
       "summary": "Figure заставила 400 андроидов круглосуточно мыть посуду",
       "link": "https://nplus1.ru/news/2026/12/24/figure-ai-the-loop",
-      "time": "2026-12-25T05:51:56+12:00"
+      "time": "2026-12-25T11:09:31+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Языковые модели договорились до семантического коллапса",
       "summary": "Языковые модели договорились до семантического коллапса",
       "link": "https://nplus1.ru/news/2026/12/24/llm-semantic-collapse",
-      "time": "2026-12-25T05:51:56+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Хитросплетения борщевика",
-      "summary": "Хитросплетения борщевика",
-      "link": "https://nplus1.ru/blog/2026/12/24/perst-133",
-      "time": "2026-12-25T05:51:56+12:00"
+      "time": "2026-12-25T11:09:31+12:00"
     }
   ]
 }
