@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T09:26:23+12:00",
+    "updated_at": "2026-12-24T14:50:26+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "«Трэвис Скотт пытается быть Джейсоном?» — фанаты оценили клип на песню из GTA 6 с Лусией",
+      "summary": "Известный рэпер Трэвис Скотт представил музыкальный клип на песню «Burn This Sh*t Down» из Grand Theft Auto VI. В нём играет актриса Манни Л. Перес, исполнившая роль Лусии.",
+      "link": "https://www.igromania.ru/news/170928/trevis-skott-pyitaetsya-byit-dzhejsonom-fanatyi-otsenili-klip-na-pesnyu-iz-gta-6-s-lusiej/",
+      "time": "2026-12-24T14:50:26+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "Триумф GTA 6, лучшие игры в Steam, «популярность» Xbox — аналитики подвели итоги 2026 года",
       "summary": "На сайте GamesIndustry опубликовали традиционные итоги года, показывающие достижения игровой индустрии за 2026 год.",
       "link": "https://www.igromania.ru/news/170927/triumf-gta-6-luchshie-igryi-v-steam-populyarnost-xbox-analitiki-podveli-itogi-2026-goda/",
-      "time": "2026-12-24T09:26:23+12:00"
+      "time": "2026-12-24T14:50:26+12:00"
     },
     {
       "category": "Игры",
       "title": "Рогалик Fortune Seller начали бесплатно отдавать в Epic Games Store",
       "summary": "Новой бесплатной раздачей в Epic Games Store стал рогалик Fortune Seller. Забрать можно в течение суток, до 24 декабря 19:00 МСК.",
       "link": "https://www.igromania.ru/news/170926/rogalik-fortune-seller-nachali-besplatno-otdavat-v-epic-games-store/",
-      "time": "2026-12-24T09:26:23+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Аниме Sekiro: No Defeat по Sekiro: Shadows Die Twice стартует в цифре 6 января",
-      "summary": "Авторы «Сэкиро: Без поражений» (Sekiro: No Defeat) показали трейлер аниме по Sekiro: Shadows Die Twice и объявили дату цифровой премьеры — 6 января 2027 года.",
-      "link": "https://www.igromania.ru/news/170925/anime-sekiro-no-defeat-po-sekiro-shadows-die-twice-startuet-v-tsifre-6-yanvarya/",
-      "time": "2026-12-24T09:26:23+12:00"
+      "time": "2026-12-24T14:50:26+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Ковид не повлиял на риск развития нейросенсорной тугоухости",
       "summary": "Ковид не повлиял на риск развития нейросенсорной тугоухости",
       "link": "https://nplus1.ru/news/2026/12/23/covid-hearing-loss",
-      "time": "2026-12-24T09:26:23+12:00"
+      "time": "2026-12-24T14:50:26+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Запрет отвода по религиозным причинам сменил снижение охвата вакцинацией на рост",
       "summary": "Запрет отвода по религиозным причинам сменил снижение охвата вакцинацией на рост",
       "link": "https://nplus1.ru/news/2026/12/23/no-religious-exemptions",
-      "time": "2026-12-24T09:26:23+12:00"
+      "time": "2026-12-24T14:50:26+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Иммунные клетки заинтересовались тканью за годы до ее злокачественной трансформации",
       "summary": "Иммунные клетки заинтересовались тканью за годы до ее злокачественной трансформации",
       "link": "https://nplus1.ru/news/2026/12/23/immune-oral-precancer",
-      "time": "2026-12-24T09:26:23+12:00"
+      "time": "2026-12-24T14:50:26+12:00"
     }
   ]
 }
