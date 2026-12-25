@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T15:16:46+12:00",
+    "updated_at": "2026-12-25T22:55:44+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "В Fortnite завезли зимние новинки по «Юным Титанам» из DC и вернули любимые многими облики",
-      "summary": "В магазине Fortnite стали доступны новые зимние облики по «Юным Титанам» из вселенной DC.",
-      "link": "https://www.igromania.ru/news/170966/v-fortnite-zavezli-zimnie-novinki-po-yunyim-titanam-iz-dc-i-vernuli-lyubimyie-mnogimi-obliki/",
-      "time": "2026-12-25T15:16:46+12:00"
+      "title": "Концерт с музыкой из игр серии Ace Combat теперь можно посмотреть в записи",
+      "summary": "Bandai Namco опубликовала запись музыкального концерта, посвящённого серии Ace Combat.",
+      "link": "https://www.igromania.ru/news/170984/kontsert-s-muzyikoj-iz-igr-serii-ace-combat-teper-mozhno-posmotret-v-zapisi/",
+      "time": "2026-12-25T22:55:44+12:00"
     },
     {
       "category": "Игры",
-      "title": "Пугающий шутер ILL дарит праздничное настроение в новом трейлере",
-      "summary": "Team Clout поздравляет всех с праздниками и дарит новый трейлер ILL. Он не только поможет создать настроение, но и порадует кадрами пугающего мира игры.",
-      "link": "https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
-      "time": "2026-12-25T15:16:46+12:00"
+      "title": "Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой",
+      "summary": "Энтузиаст под ником Keff0 выпустил мод для Resident Evil 2 (2019), который возвращает популярную механику добивания. С ним игроки смогут вновь топтать головы зомби, когда те...",
+      "link": "https://www.igromania.ru/news/170983/dlya-remejka-resident-evil-2-vyishel-mod-vozvraschayuschij-mehaniku-dobivaniya-zombi-nogoj/",
+      "time": "2026-12-25T22:55:44+12:00"
     },
     {
       "category": "Игры",
-      "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
-      "summary": "В последние годы сервис Steam неоднократно попадал в скандалы, связанные с заражением вирусами через малоизвестные игры и не только. Свежий случай касается Brotato.",
-      "link": "https://www.igromania.ru/news/170963/v-masterskoj-steam-poyavilsya-rassadnik-virusov-publikatsiyu-modov-dlya-brotato-ogranichili/",
-      "time": "2026-12-25T15:16:46+12:00"
+      "title": "Встречайте Анну — нового резонатора из Новой Федерации в Wuthering Waves!",
+      "summary": "С выходом версии 4.0 в Wuthering Waves стала доступна Анна — пятизвездочная обладательница атрибута Термо, использующая гармонизатор.",
+      "link": "https://www.igromania.ru/news/170975/vstrechajte-annu-novogo-rezonatora-iz-novoj-federatsii-v-wuthering-waves/",
+      "time": "2026-12-25T22:55:44+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Команду языковых агентов научили находить и проверять квантовые алгоритмы",
+      "summary": "Команду языковых агентов научили находить и проверять квантовые алгоритмы",
+      "link": "https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "time": "2026-12-25T22:55:44+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Неандертальцам разрешили пользоваться костяными разделочными досками",
+      "summary": "Новосибирские исследователи провели эксперимент, в ходе которого они с помощью каменных орудий очистили от мяса две коровьих лопатки, а затем разделали на них куски мяса. Впоследствии...",
+      "link": "https://nplus1.ru/news/2026/12/25/bone-as-cutting-board",
+      "time": "2026-12-25T22:55:44+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
       "summary": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
       "link": "https://nplus1.ru/news/2026/12/24/protein-mineralization",
-      "time": "2026-12-25T15:16:46+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Figure заставила 400 андроидов круглосуточно мыть посуду",
-      "summary": "Figure заставила 400 андроидов круглосуточно мыть посуду",
-      "link": "https://nplus1.ru/news/2026/12/24/figure-ai-the-loop",
-      "time": "2026-12-25T15:16:46+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Языковые модели договорились до семантического коллапса",
-      "summary": "Языковые модели договорились до семантического коллапса",
-      "link": "https://nplus1.ru/news/2026/12/24/llm-semantic-collapse",
-      "time": "2026-12-25T15:16:46+12:00"
+      "time": "2026-12-25T22:55:44+12:00"
     }
   ]
 }
