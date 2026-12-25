@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T11:09:31+12:00",
+    "updated_at": "2026-12-25T15:16:46+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "В Fortnite завезли зимние новинки по «Юным Титанам» из DC и вернули любимые многими облики",
+      "summary": "В магазине Fortnite стали доступны новые зимние облики по «Юным Титанам» из вселенной DC.",
+      "link": "https://www.igromania.ru/news/170966/v-fortnite-zavezli-zimnie-novinki-po-yunyim-titanam-iz-dc-i-vernuli-lyubimyie-mnogimi-obliki/",
+      "time": "2026-12-25T15:16:46+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Пугающий шутер ILL дарит праздничное настроение в новом трейлере",
+      "summary": "Team Clout поздравляет всех с праздниками и дарит новый трейлер ILL. Он не только поможет создать настроение, но и порадует кадрами пугающего мира игры.",
+      "link": "https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
+      "time": "2026-12-25T15:16:46+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "В мастерской Steam появился рассадник вирусов — публикацию модов для Brotato ограничили",
       "summary": "В последние годы сервис Steam неоднократно попадал в скандалы, связанные с заражением вирусами через малоизвестные игры и не только. Свежий случай касается Brotato.",
       "link": "https://www.igromania.ru/news/170963/v-masterskoj-steam-poyavilsya-rassadnik-virusov-publikatsiyu-modov-dlya-brotato-ogranichili/",
-      "time": "2026-12-25T11:09:31+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Расхваленную ролевую игру Sea of Stars стали бесплатно отдавать в Epic Games Store",
-      "summary": "В Epic Games Store стартовала очередная бесплатная раздача. На сей раз открылся новый тайный подарок — ролевая игра Sea of Stars.",
-      "link": "https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
-      "time": "2026-12-25T11:09:31+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Студия «АКСПЛЕЙ» выпустила приквел визуальной новеллы «Казаки-разбойники»",
-      "summary": "Московская студия «АКСПЛЕЙ» выпустила приквел «Казаки-разбойники. Начало».",
-      "link": "https://www.igromania.ru/news/170961/studiya-aksplej-vyipustila-prikvel-vizualnoj-novellyi-kazaki-razbojniki/",
-      "time": "2026-12-25T11:09:31+12:00"
+      "time": "2026-12-25T15:16:46+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
       "summary": "Ученые направили минерализацию оксидов металлов заново сконструированными белками",
       "link": "https://nplus1.ru/news/2026/12/24/protein-mineralization",
-      "time": "2026-12-25T11:09:31+12:00"
+      "time": "2026-12-25T15:16:46+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Figure заставила 400 андроидов круглосуточно мыть посуду",
       "summary": "Figure заставила 400 андроидов круглосуточно мыть посуду",
       "link": "https://nplus1.ru/news/2026/12/24/figure-ai-the-loop",
-      "time": "2026-12-25T11:09:31+12:00"
+      "time": "2026-12-25T15:16:46+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Языковые модели договорились до семантического коллапса",
       "summary": "Языковые модели договорились до семантического коллапса",
       "link": "https://nplus1.ru/news/2026/12/24/llm-semantic-collapse",
-      "time": "2026-12-25T11:09:31+12:00"
+      "time": "2026-12-25T15:16:46+12:00"
     }
   ]
 }
