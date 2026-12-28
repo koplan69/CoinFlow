@@ -1,51 +1,30 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T13:27:28+12:00",
+    "updated_at": "2026-12-28T22:04:52+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
-      "category": "Игры",
-      "title": "Головоломка Monument Valley 3 стала новой бесплатной игрой в Epic Games Store",
-      "summary": "Новой бесплатной игрой в Epic Games Store стала Monument Valley 3. Забрать головоломку можно в течение суток, до 28 декабря 19:00 МСК.",
-      "link": "https://www.igromania.ru/news/171020/golovolomka-monument-valley-3-stala-novoj-besplatnoj-igroj-v-epic-games-store/",
-      "time": "2026-12-28T13:27:28+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Старт «Гарри Поттера» показал лучший результат для HBO в Великобритании после финала «Игры престолов»",
-      "summary": "Первые серии сериала по «Гарри Поттеру» только в Великобритании привлекли 2,7 млн человек.",
-      "link": "https://www.igromania.ru/news/171019/start-garri-pottera-pokazal-luchshij-rezultat-dlya-hbo-v-velikobritanii-posle-finala-igryi-prestolov/",
-      "time": "2026-12-28T13:27:28+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "В Escape from Tarkov внесли первые изменения после запуска второго сезона",
-      "summary": "Разработчики внесли первые изменения во второй сезон Escape from Tarkov под названием UNTAR Control. Они направлены на баланс. Команда изменила соотношение числа Диких и бойцов UNTAR на...",
-      "link": "https://www.igromania.ru/news/171018/v-escape-from-tarkov-vnesli-pervyie-izmeneniya-posle-zapuska-vtorogo-sezona/",
-      "time": "2026-12-28T13:27:28+12:00"
+      "category": "Наука и космос",
+      "title": "В Денисовой пещере раскопали бусины из яичной скорлупы",
+      "summary": "Российские археологи в уходящем году провели очередные раскопки в Денисовой пещере. В удаленной части одной из галерей они обнаружили сотни артефактов разных эпох, в том числе украшения,...",
+      "link": "https://nplus1.ru/news/2026/12/28/excavations-in-denisova-cave",
+      "time": "2026-12-28T22:04:52+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Крот преодолел шесть метров по вертикальным водосточным трубам",
-      "summary": "Крот преодолел шесть метров по вертикальным водосточным трубам",
-      "link": "https://nplus1.ru/news/2026/12/25/mole-ascending-and-descending-downpipes",
-      "time": "2026-12-28T13:27:28+12:00"
+      "title": "Палеонтологи отыскали в Индии остатки одного из самых мелких парнокопытных",
+      "summary": "Палеонтологи отыскали в Индии остатки одного из самых мелких парнокопытных",
+      "link": "https://nplus1.ru/news/2026/12/28/lilliputia-gujjarorum",
+      "time": "2026-12-28T22:04:52+12:00"
     },
     {
       "category": "Наука и космос",
-      "title": "Ни холодно, ни жарко",
-      "summary": "Ни холодно, ни жарко",
-      "link": "https://nplus1.ru/blog/2026/12/25/hot-cold-gold",
-      "time": "2026-12-28T13:27:28+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Уровень биомаркеров повреждения нейронов и глии снизился спустя год после ковида",
-      "summary": "Уровень биомаркеров повреждения нейронов и глии снизился спустя год после ковида",
-      "link": "https://nplus1.ru/news/2026/12/25/neurodegenerative-biomarkers-covid",
-      "time": "2026-12-28T13:27:28+12:00"
+      "title": "Убивающие дарвиновых вьюрков мухи проникли на Галапагосы через остров Сан-Кристобаль",
+      "summary": "Убивающие дарвиновых вьюрков мухи проникли на Галапагосы через остров Сан-Кристобаль",
+      "link": "https://nplus1.ru/news/2026/12/28/genetic-structure-vampire-fly-galapagos",
+      "time": "2026-12-28T22:04:52+12:00"
     }
   ]
 }
