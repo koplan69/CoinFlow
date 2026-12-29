@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T15:51:06+12:00",
+    "updated_at": "2026-12-30T00:54:45+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
-      "title": "Режиссёр «Вервульфа» ответил на просьбы снять фильм по Dark Souls или Bloodborne",
-      "summary": "После премьеры «Вервульфа», нового фильма режиссёра «Носферату» и «Ведьмы», многим показалось, что они нашли идеального кандидата для экранизации Dark Souls или Bloodborne.",
-      "link": "https://www.igromania.ru/news/171046/rezhissyor-vervulfa-otvetil-na-prosbyi-snyat-film-po-dark-souls-ili-bloodborne/",
-      "time": "2026-12-29T15:51:06+12:00"
+      "title": "Resistance: Fall of Man 2006 года запустили на PC в 4K",
+      "summary": "Энтузиаст выпустил на PC шутер Resistance: Fall of Man 2006 года. Simon3Sarkis создал нативный порт и выложил его в свободный доступ.",
+      "link": "https://www.igromania.ru/news/171071/resistance-fall-of-man-2006-goda-zapustili-na-pc-v-4k/",
+      "time": "2026-12-30T00:54:45+12:00"
     },
     {
       "category": "Игры",
-      "title": "На Rockstar подали в суд — актёр утверждает, что его внешность использовали в GTA 6 без согласия",
-      "summary": "Как передаёт TMZ, актёр по имени Джордж Энтони Ричардсон (короткометражка Inhuman Tethers) подал в суд на Rockstar Games.",
-      "link": "https://www.igromania.ru/news/171045/na-rockstar-podali-v-sud-aktyor-utverzhdaet-chto-ego-vneshnost-ispolzovali-v-gta-6-bez-soglasiya/",
-      "time": "2026-12-29T15:51:06+12:00"
+      "title": "GTA 6, Queenʼs Domain и Mewgenics возглавили топ игр года известного аналитика",
+      "summary": "Известный отраслевой аналитик Рис Эллиот назвал свой топ игр 2026 года. На первом месте расположилась GTA 6.",
+      "link": "https://www.igromania.ru/news/171070/gta-6-queens-domain-i-mewgenics-vozglavili-top-igr-goda-izvestnogo-analitika/",
+      "time": "2026-12-30T00:54:45+12:00"
     },
     {
       "category": "Игры",
-      "title": "Альфа-тест шутера Fragmentary Order создателя Escape from Tarkov перенесли на январь",
-      "summary": "Rant Gaming Studios объявила, что запуск альфа-тестирования шутера Fragmentary Order переносится на январь 2027 года.",
-      "link": "https://www.igromania.ru/news/171044/alfa-test-shutera-fragmentary-order-sozdatelya-escape-from-tarkov-perenesli-na-yanvar/",
-      "time": "2026-12-29T15:51:06+12:00"
+      "title": "20 минут мультиплеерного мода для Final Fantasy 7 Rebirth показали в сети",
+      "summary": "Энтузиаст создаёт мультиплеерный мод для Final Fantasy VII Rebirth. Профильный портал обратил внимание, что моддер уже подготовил демонстрацию геймплея.",
+      "link": "https://www.igromania.ru/news/171069/20-minut-multipleernogo-moda-dlya-final-fantasy-7-rebirth-pokazali-v-seti/",
+      "time": "2026-12-30T00:54:45+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Плесень и табачный дым в доме связали с риском развития астмы у детей",
+      "summary": "Плесень и табачный дым в доме связали с риском развития астмы у детей",
+      "link": "https://nplus1.ru/news/2026/12/29/household-air-asthma",
+      "time": "2026-12-30T00:54:45+12:00"
+    },
+    {
+      "category": "Наука и космос",
+      "title": "Опустевшие коконы бабочек-слизневидок стали убежищем для разнообразных беспозвоночных",
+      "summary": "Опустевшие коконы бабочек-слизневидок стали убежищем для разнообразных беспозвоночных",
+      "link": "https://nplus1.ru/news/2026/12/29/parasa-lepida",
+      "time": "2026-12-30T00:54:45+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Математик подсчитал число построек из одиннадцати кирпичиков LEGO",
       "summary": "Математик подсчитал число построек из одиннадцати кирпичиков LEGO",
       "link": "https://nplus1.ru/news/2026/12/28/lego-bricks",
-      "time": "2026-12-29T15:51:06+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Акупунктуру с моксотерапией связали со снижением интенсивности симптомов депрессии",
-      "summary": "Акупунктуру с моксотерапией связали со снижением интенсивности симптомов депрессии",
-      "link": "https://nplus1.ru/news/2026/12/28/integrated-acupuncture",
-      "time": "2026-12-29T15:51:06+12:00"
-    },
-    {
-      "category": "Наука и космос",
-      "title": "Зоологи подтвердили избирательность улиток-коллекционеров",
-      "summary": "Зоологи подтвердили избирательность улиток-коллекционеров",
-      "link": "https://nplus1.ru/news/2026/12/28/onustus-caribaeus",
-      "time": "2026-12-29T15:51:06+12:00"
+      "time": "2026-12-30T00:54:45+12:00"
     }
   ]
 }
