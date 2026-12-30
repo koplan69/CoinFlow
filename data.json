@@ -1,30 +1,51 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T08:54:23+12:00",
+    "updated_at": "2026-12-30T14:01:42+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
+      "category": "Игры",
+      "title": "Resident Evil Requiem, Subnautica 2 и Slay the Spire 2 вошли в топ самых успешных игр 2026 года в Steam",
+      "summary": "Valve подвела итоги 2026 года, рассказав о самых успешных играх в Steam за последние 12 месяцев.",
+      "link": "https://www.igromania.ru/news/171078/resident-evil-requiem-subnautica-2-i-slay-the-spire-2-voshli-v-top-samyih-uspeshnyih-igr-2026-goda-v-steam/",
+      "time": "2026-12-30T14:01:42+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Песочницу The Survivalists начали бесплатно отдавать в Epic Games Store",
+      "summary": "В Epic Games Store началась бесплатная раздача The Survivalists —.забрать приключенческую песочницу можно в течение суток, до вечера 30 декабря.",
+      "link": "https://www.igromania.ru/news/171075/pesochnitsu-the-survivalists-nachali-besplatno-otdavat-v-epic-games-store/",
+      "time": "2026-12-30T14:01:42+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "52 бесплатные крутки и оперативник 6★ на выбор — что подарят на годовщину Arknights: Endfield?",
+      "summary": "На презентации версии 2.0 авторы Arknights: Endfield раскрыли награды за первую годовщину игры. В праздничную подборку вошли 18 500 ороберилов и 15 разрешений на наем.",
+      "link": "https://www.igromania.ru/news/171077/52-besplatnyie-krutki-i-operativnik-6-na-vyibor-chto-podaryat-na-godovschinu-arknights-endfield/",
+      "time": "2026-12-30T14:01:42+12:00"
+    },
+    {
       "category": "Наука и космос",
       "title": "Наука плавного сцепления",
       "summary": "Представьте крутой поворот на трассе под ливнем или заснеженный подъем в горах. У машины с автоматически подключаемым полным приводом в обычном режиме работает в основном передняя ось....",
       "link": "https://nplus1.ru/material/2026/12/29/gear-oil",
-      "time": "2026-12-30T08:54:23+12:00"
+      "time": "2026-12-30T14:01:42+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Китайский андроид освоил ходьбу на шаре",
       "summary": "Китайский андроид освоил ходьбу на шаре",
       "link": "https://nplus1.ru/news/2026/12/29/agibot-ball-walk",
-      "time": "2026-12-30T08:54:23+12:00"
+      "time": "2026-12-30T14:01:42+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Число людей с синдромом Гийена — Барре выросло в 1,7 раза с 1990 по 2023 год",
       "summary": "Число людей с синдромом Гийена — Барре выросло в 1,7 раза с 1990 по 2023 год",
       "link": "https://nplus1.ru/news/2026/12/29/guillain-barre-burden",
-      "time": "2026-12-30T08:54:23+12:00"
+      "time": "2026-12-30T14:01:42+12:00"
     }
   ]
 }
