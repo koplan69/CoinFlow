@@ -1,51 +1,51 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T03:34:16+12:00",
+    "updated_at": "2027-01-01T10:01:24+12:00",
     "source": "https://habr.com",
     "timezone": "UTC+12 (Камчатка)"
   },
   "items": [
     {
       "category": "Игры",
+      "title": "С Новым Годом!",
+      "summary": "2026 год подходит к концу. И уже вот-вот настанет будущее. Хочется верить, что 2027-й принесёт нам ещё больше успешных, ярких, запоминающихся и увлекательных игр.",
+      "link": "https://www.igromania.ru/news/171117/s-novyim-godom/",
+      "time": "2027-01-01T10:01:24+12:00"
+    },
+    {
+      "category": "Игры",
+      "title": "Payday 3 можно бесплатно забрать в Epic Games Store в течение недели",
+      "summary": "Шутер об ограбления Payday 3 стал последней бесплатной раздачей в Epic Games Store в 2026 году. Забрать игру можно в течение недели, до вечера 7 января.",
+      "link": "https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
+      "time": "2027-01-01T10:01:24+12:00"
+    },
+    {
+      "category": "Игры",
       "title": "GTA 6 — «это умная игра, которая предполагает, что её игроки тоже умны», говорит разработчик John Wick Hex и TRON: Catalyst",
       "summary": "Журналисты GamesRadar+ продолжают делиться ответами разработчиков, которые размышляют о Grand Theft Auto VI и её влиянии на игровую индустрию.",
       "link": "https://www.igromania.ru/news/171115/gta-6-eto-umnaya-igra-kotoraya-predpolagaet-chto-eyo-igroki-tozhe-umnyi-govorit-razrabotchik-john-wick-hex-i-tron-catalyst/",
-      "time": "2027-01-01T03:34:16+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Зомби-экшен Dead Island 2 получила рейтинг для Nintendo Switch 2 — релиз не за горами?",
-      "summary": "Судя по всему, зомби-экшен Dead Island 2 получит версию для Nintendo Switch 2. На это указывает возрастной рейтинг, который присвоили соответствующей версии игры на Тайване.",
-      "link": "https://www.igromania.ru/news/171114/zombi-ekshen-dead-island-2-poluchila-rejting-dlya-nintendo-switch-2-reliz-ne-za-gorami/",
-      "time": "2027-01-01T03:34:16+12:00"
-    },
-    {
-      "category": "Игры",
-      "title": "Создатель Fable и Black & White вспомнил, как нанял простого курьера и отказал гостю из Италии — и тот остался под дождём",
-      "summary": "Легендарный разработчик Питер Молиньё, известный по ролевой серии Fable и симуляторам бога вроде Dungeon Keeper и Black & White, вспомнил странные случаи, когда кто-то захотел стать его...",
-      "link": "https://www.igromania.ru/news/171113/sozdatel-fable-i-black-and-white-vspomnil-kak-nanyal-prostogo-kurera-i-otkazal-gostyu-iz-italii-i-tot-ostalsya-pod-dozhdyom/",
-      "time": "2027-01-01T03:34:16+12:00"
+      "time": "2027-01-01T10:01:24+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Искристая физика",
       "summary": "Среди всей пиротехники, сгорающей в новогоднюю ночь, больше всего меня привлекают бенгальские огни. В этот раз мне стало интересно, что сможет сделать один студент в учебной лаборатории...",
       "link": "https://nplus1.ru/blog/2026/12/31/burning-sparklers-for-science",
-      "time": "2027-01-01T03:34:16+12:00"
+      "time": "2027-01-01T10:01:24+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Обретенное время",
       "summary": "Иногда запахи становятся хранителями коллективной памяти, общих ассоциаций. Так, Новый год почти всегда пахнет мандаринами, оливье и елкой. Почему запахи так настойчиво противостоят...",
       "link": "https://nplus1.ru/material/2026/12/31/smell-resurrects-the-past",
-      "time": "2027-01-01T03:34:16+12:00"
+      "time": "2027-01-01T10:01:24+12:00"
     },
     {
       "category": "Наука и космос",
       "title": "Физики поспорили о природе загадочного события LZ",
       "summary": "Физики поспорили о природе загадочного события LZ",
       "link": "https://nplus1.ru/news/2026/12/30/lz-event-as-higgsino",
-      "time": "2027-01-01T03:34:16+12:00"
+      "time": "2027-01-01T10:01:24+12:00"
     }
   ]
 }
